@@ -1,3 +1,9 @@
+<div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shaheer741/shaheer741/main/dark_mode.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shaheer741/shaheer741/main/light_mode.svg">
+  <img alt="Shaheer profile card" src="https://raw.githubusercontent.com/shaheer741/shaheer741/main/dark_mode.svg">
+</picture>
 <div id="header" align="center">
   <h1>Hello there, I'm Shaheer</h1>
   <img src="https://raw.githubusercontent.com/shaheer741/shaheer741/refs/heads/main/assets/images/developer.gif" width="600" />
@@ -51,3 +57,4 @@
   <img src="https://github.com/devicons/devicon/blob/master/icons/rstudio/rstudio-original.svg" title="R" alt="R" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/d3js/d3js-original.svg"  title="D3" alt="D3" width="40" height="40"/>&nbsp;
   <div> -->
+</div>
