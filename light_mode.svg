@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,'SFMono-Regular',Menlo,monospace" width="1015" height="601">
+<style>
+.key {fill: #953800;}
+.value {fill: #0a3069;}
+.dots {fill: #c2cfde;}
+text, tspan {white-space: pre;}
+.thought {opacity: 0; transform-box: fill-box; transform-origin: center; animation: think ease-out infinite;}
+@keyframes think {
+  0% {opacity: 0; transform: translate(0, 0) scale(0.6);}
+  20% {opacity: 0.95;}
+  70% {opacity: 0.6;}
+  100% {opacity: 0; transform: translate(var(--drift), -75px) scale(1.1);}
+}
+.rain {opacity: 0.35; animation: fall linear infinite;}
+@keyframes fall {from {transform: translateY(-100%);} to {transform: translateY(var(--fall));}}
+.cursor {animation: blink 1s step-end infinite;}
+@keyframes blink {0%, 100% {opacity: 1;} 50% {opacity: 0;}}
+@media (prefers-reduced-motion: reduce) {
+  .thought, .rain {display: none;}
+  .cursor {animation: none;}
+}
+</style>
+<defs><clipPath id="card"><rect width="1015" height="601" rx="15"/></clipPath></defs>
+<rect width="1015" height="601" fill="#f6f8fa" rx="15"/>
+<path d="M15 0H1000A15 15 0 0 1 1015 15V34H0V15A15 15 0 0 1 15 0Z" fill="#24292f" fill-opacity="0.07"/>
+<circle cx="24" cy="17" r="6" fill="#ff5f56"/><circle cx="42" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
+<text x="508" y="21" font-size="12px" text-anchor="middle" fill="#c2cfde">shaheer@github — zsh</text>
+<text fill="#24292f" font-size="9px">
+<tspan x="24.0" y="161.6">                          #**++*#*</tspan>
+<tspan x="24.0" y="172.1">                       #+--==+++-;=*#</tspan>
+<tspan x="24.0" y="182.6">                     *==**+#*=+*-==--*###%#</tspan>
+<tspan x="24.0" y="193.1">                   ##+#+*+*###%*##*+++-;-=**++##</tspan>
+<tspan x="24.0" y="203.6">                 +*;:;*@@#%#@%#%#*%%%****+=-;:,:=+*#</tspan>
+<tspan x="24.0" y="214.1">               #=;:;+#%@@@@%%@%#@%###%%##**++=;-;,:=*#</tspan>
+<tspan x="24.0" y="224.6">              +---=##%@@@@@@@@@@%%@@@@@@@@%%***+-;:,,+#</tspan>
+<tspan x="24.0" y="235.1">             ++=##@@@@@@@@%%%##%%%@@@@@@@@@@@@%##+===++**</tspan>
+<tspan x="24.0" y="245.6">           +*++#@@@@@#+=-;::::;--===+***##%%@@@@##%##%@=++</tspan>
+<tspan x="24.0" y="256.1">          *==+*%@@#*+-::,....,,,,,,,::::;;--=*#%@@%#++%*=-*</tspan>
+<tspan x="24.0" y="266.6">         +=+##%@%*=,..........,..,,,,,,,.,,,,,,:;=+#%%+**+=#</tspan>
+<tspan x="24.0" y="277.1">        ==**#+=*=:..........,,,,,,,,,,,,,,,...,,,:-==**+%+==#</tspan>
+<tspan x="24.0" y="287.6">        =*%=%*%#=......,,,,,,,,,,,,,,:,,,,,,,........:,+#@--=</tspan>
+<tspan x="24.0" y="298.1">       *+=+##%@+;....,..,...,,,,,,,,,,,,,,,,,..........,+#+--+</tspan>
+<tspan x="24.0" y="308.6">       *=*=##@%:......................,.................-**+=*</tspan>
+<tspan x="24.0" y="319.1">       #+=+*@@=,........................................:+#+%+*</tspan>
+<tspan x="24.0" y="329.6">        +=*#%+:....:;--;-;:,,...........................,;#++*+</tspan>
+<tspan x="24.0" y="340.1">        *=%%%+...,-=+==*++==---:,,,,,,,,,,,,,::::::::...,;#*==*</tspan>
+<tspan x="24.0" y="350.6">        %+#@#=..,;-*%@@@@@@@@@#=--;;:::::;-=+++=--;;:;,..:@@#+*</tspan>
+<tspan x="24.0" y="361.1">        %+*@#;..,:;==+**###*#***+++=---=+%@@@@@@@@%*=-;..-#@*=</tspan>
+<tspan x="24.0" y="371.6">         =+@*:...,,;-==***++**===-;-==-=++++##***##*+=;,.;#%==</tspan>
+<tspan x="24.0" y="382.1">         =*@*;...,:=+++####***#*+;:::::+**##++#%#***=-;,.:*@+*</tspan>
+<tspan x="24.0" y="392.6">         **@*;...,:=+=+##%#*+%#==:,.,,:+*#%+*@@%@*+#-;:,.:*%*</tspan>
+<tspan x="24.0" y="403.1">         #*%*:....,,-:==-=+*++=;:,....,;=+*++=+=+=;;-:...;+%#</tspan>
+<tspan x="24.0" y="413.6">        #=#*+,......,,;;-----;:,,.......:;-===++==;,,....;*#%</tspan>
+<tspan x="24.0" y="424.1">        %=*+-........,,:;;;:,,............,:;--;:,.......:-++#</tspan>
+<tspan x="24.0" y="434.6">         =-+-,........,,,,,.,,............,:::::,........,;+=%</tspan>
+<tspan x="24.0" y="445.1">         *++;:...,.........,:;,.......,,.:;:,.,,,........:=-+</tspan>
+<tspan x="24.0" y="455.6">          %==;,.,........,,:--=;;:,,:,,,,;==::,,........,;-*</tspan>
+<tspan x="24.0" y="466.1">          %+*;,........,,:;;::;+##=:;;+*+;,--;:,,......,:=-#</tspan>
+<tspan x="24.0" y="476.6">           **=:,....,,,:::::-;=@@@@+=**#*=--;;;;:,,....,;==#</tspan>
+<tspan x="24.0" y="487.1">           =++;:,..,,::;;--;=*%#++*****==#-;-=-;;::,,.,;++-#</tspan>
+<tspan x="24.0" y="497.6">           ==*+-:,,::;-+=+**##%##%%@%*+**#+-==-;-;::,,:=+#-#</tspan>
+<tspan x="24.0" y="508.1">           *-*#=--;;;+##+##%%%%@@#%%@@@%%@%%+*+*==-;;;-++++</tspan>
+<tspan x="24.0" y="518.6">            =+#*-=---+*##@@@@@@@@%#+*%@@%@@@@%#%@##*--=%*=-</tspan>
+<tspan x="24.0" y="529.1">            =+**=+*+-+##%@@%##*+=--==-==+*##%@@@#+**+*#%*+=</tspan>
+<tspan x="24.0" y="539.6">            =+##+**+*##@%#*+===-;;;:;;;--=-=*%%%##+*#*#++=-</tspan>
+<tspan x="24.0" y="550.1">             =*%#*%####%%%#*###*##*##*#**#%%%@@%#%##**+**+-</tspan>
+<tspan x="24.0" y="560.6">              +**###%#%#@%%%%%%%@@#@@@@%@%%%%@%#**%**#*#++=</tspan>
+</text>
+<text x="396" y="78.0" font-size="20px" text-anchor="start" fill="#953800" font-weight="bold">Hi, I&#x27;m Shaheer 👋</text>
+<text x="396" y="100.0" font-size="16px" text-anchor="start" fill="#24292f">Full-Stack Developer | MERN &amp; React Native</text>
+<text fill="#24292f" font-size="16px">
+<tspan x="396" y="133">shaheer@github <tspan class="dots">-----------------------------------------------</tspan></tspan>
+<tspan x="396" y="153"><tspan class="dots">. </tspan><tspan class="key">OS</tspan>:<tspan class="dots"> .............................. </tspan><tspan class="value">Windows / Linux / Android</tspan></tspan>
+<tspan x="396" y="173"><tspan class="dots">. </tspan><tspan class="key">Host</tspan>:<tspan class="dots"> ..................................... </tspan><tspan class="value">Lahore, Pakistan</tspan></tspan>
+<tspan x="396" y="193"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dots"> ........................... </tspan><tspan class="value">Building &amp; shipping code</tspan></tspan>
+<tspan x="396" y="213"><tspan class="dots">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="dots"> .................................. </tspan><tspan class="value">Software Engineer</tspan></tspan>
+<tspan x="396" y="233"><tspan class="dots">. </tspan><tspan class="key">IDE</tspan>:<tspan class="dots"> ....................................... </tspan><tspan class="value">VS Code, Cursor</tspan></tspan>
+<tspan x="396" y="253"><tspan class="dots">.</tspan></tspan>
+<tspan x="396" y="273"><tspan class="dots">. </tspan><tspan class="key">Languages.Programming</tspan>:<tspan class="dots"> ..... </tspan><tspan class="value">JavaScript, TypeScript, Node.js</tspan></tspan>
+<tspan x="396" y="293"><tspan class="dots">. </tspan><tspan class="key">Languages.Frameworks</tspan>:<tspan class="dots"> ......... </tspan><tspan class="value">React, React Native, Express</tspan></tspan>
+<tspan x="396" y="313"><tspan class="dots">. </tspan><tspan class="key">Languages.Computer</tspan>:<tspan class="dots"> ........... </tspan><tspan class="value">HTML, CSS, MongoDB, Firebase</tspan></tspan>
+<tspan x="396" y="333"><tspan class="dots">. </tspan><tspan class="key">Languages.Real</tspan>:<tspan class="dots"> .............................. </tspan><tspan class="value">English, Urdu</tspan></tspan>
+<tspan x="396" y="353"><tspan class="dots">.</tspan></tspan>
+<tspan x="396" y="373"><tspan class="dots">. </tspan><tspan class="key">Hobbies.Software</tspan>:<tspan class="dots"> ....... </tspan><tspan class="value">MERN apps, mobile UIs, open-source</tspan></tspan>
+<tspan x="396" y="393"><tspan class="dots">. </tspan><tspan class="key">Hobbies.Learning</tspan>:<tspan class="dots"> ................ </tspan><tspan class="value">Continuous skill-building</tspan></tspan>
+<tspan x="396" y="413"><tspan class="dots">.</tspan></tspan>
+<tspan x="396" y="433"><tspan class="dots">- </tspan>Contact <tspan class="dots">----------------------------------------------------</tspan></tspan>
+<tspan x="396" y="453"><tspan class="dots">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="dots"> .................................. </tspan><tspan class="value">shaheerkhalid10</tspan></tspan>
+<tspan x="396" y="473"><tspan class="dots">. </tspan><tspan class="key">StackOverflow</tspan>:<tspan class="dots"> .............................. </tspan><tspan class="value">shaheer-khalid</tspan></tspan>
+<tspan x="396" y="493"><tspan class="dots">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="dots"> ......................................... </tspan><tspan class="value">shaheer741</tspan></tspan>
+<tspan x="396" y="513"><tspan class="dots">.</tspan></tspan>
+<tspan x="396" y="533"><tspan class="dots">- </tspan>Status <tspan class="dots">-----------------------------------------------------</tspan></tspan>
+<tspan x="396" y="553"><tspan class="dots">. </tspan><tspan class="key">Currently</tspan>:<tspan class="dots"> ............. </tspan><tspan class="value">Shipping real-world apps &amp; learning</tspan></tspan>
+</text>
+<text x="396" y="573" font-size="16px" fill="#953800">shaheer@github:~$ </text>
+<rect class="cursor" x="569" y="560" width="10" height="18" fill="#0a3069"/>
+<text class="thought" x="97" y="226" font-size="12px" fill="#953800" style="--drift: -12px; animation-duration: 7.45s; animation-delay: -4.85s">JS</text>
+<text class="thought" x="140" y="174" font-size="16px" fill="#0a3069" style="--drift: -5px; animation-duration: 7.17s; animation-delay: -3.64s">TS</text>
+<text class="thought" x="169" y="153" font-size="12px" fill="#c2cfde" style="--drift: -13px; animation-duration: 7.27s; animation-delay: -3.09s">RN</text>
+<text class="thought" x="231" y="174" font-size="13px" fill="#953800" style="--drift: -10px; animation-duration: 8.19s; animation-delay: -8.00s">⚛️</text>
+<text class="thought" x="261" y="184" font-size="13px" fill="#0a3069" style="--drift: 10px; animation-duration: 7.43s; animation-delay: -0.88s">💻</text>
+<text class="thought" x="295" y="195" font-size="12px" fill="#c2cfde" style="--drift: -9px; animation-duration: 8.71s; animation-delay: -1.64s">🚀</text>
+</svg>
